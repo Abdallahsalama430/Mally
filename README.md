@@ -13,3 +13,4 @@ Managing bills and subscriptions is difficult when expenses come from many sourc
 Instructor: Ahmed Abozyada
 # Project Links
 UX Research & User Flows (FigJam): https://www.figma.com/board/xlYzKfOBnBrFUfo6F7nh9y/Untitled?node-id=0-1&t=uBkyEsUOR95j6y1n-1
+UI Design (Figma Design): https://www.figma.com/design/kHEk5ZEWltXpIEUtBDhKlr/Mally-App?node-id=0-1&t=4Vcs9gOw5d65Xpg6-1
