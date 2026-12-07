@@ -1,4 +1,5 @@
-# Mally
+# Project Name 
+Mally
 # About The Project
 Managing bills and subscriptions is difficult when expenses come from many sources. This app gathers all your subscriptions and monthly spending in one simple place. It connects directly to your bank account to trace payments and alerts you if you pass your set budget, keeping money tracking completely effortless.
 # Team members
@@ -90,7 +91,8 @@ We use these indicators to evaluate how effectively Mally meets users' financial
 - Subscription Management Efficiency: How easily users can view, track, and manage their active subscriptions and upcoming payments.
 - User Feedback: The problems, suggestions, and improvements users share during usability testing.
 
-# Instructor: Ahmed Abozyada
+# Instructor: 
+Ahmed Abozyada
 # Project Links
 UX Research & User Flows (FigJam): https://www.figma.com/board/xlYzKfOBnBrFUfo6F7nh9y/Untitled?node-id=0-1&t=uBkyEsUOR95j6y1n-1
 
