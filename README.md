@@ -96,3 +96,5 @@ Ahmed Abozyada
 UX Research & User Flows (FigJam): https://www.figma.com/board/xlYzKfOBnBrFUfo6F7nh9y/Untitled?node-id=0-1&t=uBkyEsUOR95j6y1n-1
 
 UI Design (Figma Design): https://www.figma.com/design/kHEk5ZEWltXpIEUtBDhKlr/Mally-App?node-id=0-1&t=4Vcs9gOw5d65Xpg6-1
+
+Case study PDF : https://drive.google.com/file/d/1rlgOh4WQD0RumfzSgmW8qrlg7_R2Zw2j/view?usp=sharing
