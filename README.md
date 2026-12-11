@@ -97,4 +97,7 @@ UX Research & User Flows (FigJam): https://www.figma.com/board/xlYzKfOBnBrFUfo6F
 
 UI Design (Figma Design): https://www.figma.com/design/kHEk5ZEWltXpIEUtBDhKlr/Mally-App?node-id=0-1&t=4Vcs9gOw5d65Xpg6-1
 
-Case study PDF : https://drive.google.com/file/d/1rlgOh4WQD0RumfzSgmW8qrlg7_R2Zw2j/view?usp=sharing
+Case study drive (HD) : https://drive.google.com/file/d/1rlgOh4WQD0RumfzSgmW8qrlg7_R2Zw2j/view?usp=sharing
+
+Case study PDF : [Abdallah Salama Case study-2.pdf](https://github.com/user-attachments/files/36189457/Abdallah.Salama.Case.study-2.pdf)
+
